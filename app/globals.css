@@ -3,12 +3,12 @@
 @tailwind utilities;
 
 :root {
-  --brown-main: #8B5E3C;
-  --brown-dark: #6B4528;
-  --brown-light: #C49A72;
-  --cream: #EDEAE3;
-  --warm-white: #FAF8F4;
-  --text-dark: #2C1F14;
+  --brown-main: #7A4E31;     /* Deeper, more characterful brown */
+  --brown-dark: #4A2E1A;     /* Rich espresso */
+  --brown-light: #C5986E;    /* Warm copper/gold */
+  --cream: #EAE3DA;          /* More solid cream */
+  --warm-white: #F9F7F2;     /* Crisp warm white */
+  --text-dark: #1A1311;      /* Deepest brown-black */
 }
 
 *,
